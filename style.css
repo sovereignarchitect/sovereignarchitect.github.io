@@ -115,3 +115,8 @@ footer {
     height: auto;
     margin: 0 auto 28px auto;
 }
+.series-intro {
+  max-width: 720px;
+  margin: 0 auto 2rem auto;
+  line-height: 1.6;
+}
